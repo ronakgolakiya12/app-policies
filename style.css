@@ -13,4 +13,3 @@ p+p{margin-top:8px}
 a{color:var(--accent)}
 .app{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;color:var(--text);font-weight:600;min-height:64px}
 .app span:last-child{color:var(--accent);font-size:1.4rem}
-footer{text-align:center;color:var(--sub);font-size:.85rem;padding:0 16px 32px}
